@@ -15,17 +15,5 @@ Responsive Design: Fully optimized UI for smooth navigation across mobile, table
 
 🛠️ Tech Stack
 Core: HTML5, CSS3, JavaScript / React.js
+<img width="936" height="335" alt="image" src="https://github.com/user-attachments/assets/c0fd94c0-c37e-434a-b42c-41838afb2245" />
 
-Styling: Tailwind CSS / Bootstrap / Styled Components (choose your styling framework)
-├── public/              # Static assets (images, icons, index.html)
-├── src/
-│   ├── assets/          # Images, logos, and global styles
-│   ├── components/      # Reusable UI components (Navbar, Button, Card)
-│   ├── context/         # Global state management / Context API
-│   ├── pages/           # Main views (Dashboard, Login, Analytics)
-│   ├── services/        # API integration / Axios configuration
-│   ├── App.js           # Main application router and root
-│   └── index.js         # Entry point
-├── .env.example         # Example environment variables
-├── package.json         # Project dependencies and scripts
-└── README.md
