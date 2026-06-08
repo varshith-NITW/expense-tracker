@@ -1,0 +1,70 @@
+.App{
+  width:40%;
+  background-color:rgb(140, 255, 242);
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+ 
+}
+
+ .App-title{
+  text-align: center;
+  font-size:50px;
+  color: rgb(245, 74, 0);
+ border-radius: 15%;
+ background-color: #277DF5;
+  
+}
+.cont{
+  background-color: azure;
+  border-radius: 10%;
+  border-color: #8E27F5;
+  margin-bottom: 7px;
+}
+
+.logs{
+  font-size: 35px;
+  background-color: rgba(22, 220, 52, 0.981);
+  color: rgb(0, 19, 96);
+  padding: 20px;
+  border-radius: 10%;
+  flex-direction: column;
+ margin: 5px;
+}
+.usedfor{
+  text-align: left;
+ 
+}
+ .amount{
+  text-align: right;
+ 
+}
+.order{
+  display:flex;
+  justify-content: space-evenly;
+  background-color:#ff4365;
+ border:10px solid;
+ margin: 5px;
+ border-color: #17a398;
+  
+}
+
+.del{
+  background-color: red;
+  border-radius: 50%;
+
+}
+.sub{
+  background-color: greenyellow;
+}
+.log-div{
+  background-color: #F5AD27;
+  border: solid;
+  border-color: #F54627;
+  border-radius: 10%;
+  
+}
+
